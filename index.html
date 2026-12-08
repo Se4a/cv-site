@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vladimir Terentiev — AI Product / Project Manager</title>
+<meta name="description" content="I build products end-to-end with AI-agent teams. Two products in production: FragBase (CS2 stats overlay, Steam) and an automated monitoring & analytics platform preventing €400K+ in monthly losses.">
+<meta property="og:title" content="Vladimir Terentiev — AI Product / Project Manager">
+<meta property="og:description" content="Products built end-to-end with AI-agent teams. FragBase — CS2 stats overlay in the Steam ecosystem.">
+<meta property="og:image" content="assets/shot-overlay.jpg">
+<link rel="icon" href="data:,">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        steam: { bg: '#1b2838', deep: '#16202d', panel: '#16202d', edge: '#2a475e', blue: '#66c0f4', text: '#c7d5e0', dim: '#8f98a0' },
+        fb: { orange: '#FF7A00' }
+      }
+    }
+  }
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+  .chip { border: 1px solid #2a475e; background: rgba(103,194,244,.06); color: #c7d5e0; border-radius: 4px; padding: 2px 10px; font-size: 13px; line-height: 24px; display: inline-block; }
+  .stat { font-variant-numeric: tabular-nums; }
+  video { background: #000; }
+</style>
+</head>
+<body class="bg-steam-bg text-steam-text antialiased">
+
+<!-- ======= Header ======= -->
+<header class="border-b border-steam-edge/60 bg-steam-deep/80 backdrop-blur">
+  <div class="max-w-6xl mx-auto px-6 h-14 flex items-center justify-between">
+    <a href="#top" class="text-white font-bold tracking-wide">VLADIMIR TERENTIEV</a>
+    <nav class="hidden md:flex items-center gap-6 text-sm text-steam-dim">
+      <a href="#products" class="hover:text-steam-blue transition-colors">Products</a>
+      <a href="#pipeline" class="hover:text-steam-blue transition-colors">AI Pipeline</a>
+      <a href="#career" class="hover:text-steam-blue transition-colors">Career</a>
+      <a href="#skills" class="hover:text-steam-blue transition-colors">Skills</a>
+      <a href="cv.pdf" download class="ml-2 px-4 py-1.5 rounded bg-fb-orange text-[#1a1c26] font-bold text-sm hover:brightness-110 transition">Download CV</a>
+    </nav>
+    <a href="cv.pdf" download class="md:hidden px-3 py-1.5 rounded bg-fb-orange text-[#1a1c26] font-bold text-xs">CV</a>
+  </div>
+</header>
+
+<!-- ======= Hero ======= -->
+<section id="top" class="relative overflow-hidden">
+  <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(102,192,244,.14),transparent_55%),radial-gradient(ellipse_at_bottom_left,rgba(255,122,0,.10),transparent_50%)]"></div>
+  <div class="relative max-w-6xl mx-auto px-6 pt-20 pb-16 md:pt-28 md:pb-20">
+    <p class="text-steam-blue font-semibold tracking-widest text-sm mb-4">VLADIMIR TERENTIEV</p>
+    <h1 class="text-white font-extrabold text-4xl md:text-5xl leading-tight">
+      AI Product / Project Manager<br>
+      <span class="block mt-3 text-2xl md:text-3xl font-bold text-steam-blue">I ship products end-to-end with AI-agent teams</span>
+    </h1>
+    <p class="mt-6 max-w-2xl text-lg text-steam-text/90">
+      6+ years in iGaming &amp; Fintech payments. Two products in production —
+      <b class="text-white">FragBase</b>, a CS2 stats overlay in the Steam ecosystem, and an
+      <b class="text-white">automated monitoring &amp; analytics platform</b> preventing €400K+ in monthly losses.
+      Strong with data: conversions, funnels, SQL.
+    </p>
+    <div class="mt-8 flex flex-wrap gap-4">
+      <a href="cv.pdf" download class="px-6 py-3 rounded bg-fb-orange text-[#1a1c26] font-bold hover:brightness-110 transition">⬇ Download CV (PDF)</a>
+      <a href="#products" class="px-6 py-3 rounded bg-steam-edge/60 text-white font-semibold hover:bg-steam-edge transition">See the products ↓</a>
+    </div>
+    <div class="mt-8 flex flex-wrap gap-2">
+      <span class="chip">AI-Agent Workflows</span>
+      <span class="chip">Claude Code</span>
+      <span class="chip">MCP</span>
+      <span class="chip">Steamworks</span>
+      <span class="chip">Valve GSI</span>
+      <span class="chip">Electron</span>
+      <span class="chip">SQL (ClickHouse)</span>
+    </div>
+  </div>
+</section>
+
+<!-- ======= Key Products ======= -->
+<section id="products" class="max-w-6xl mx-auto px-6 py-16">
+  <h2 class="text-white font-bold text-2xl md:text-3xl mb-2">Key Products</h2>
+  <p class="text-steam-dim mb-10">Owned end-to-end: idea → AI-agent development → release engineering → production</p>
+
+  <!-- FragBase — wide feature card -->
+  <article class="rounded-lg border border-steam-edge bg-steam-panel overflow-hidden lg:grid lg:grid-cols-12">
+    <div class="p-6 md:p-8 lg:col-span-7">
+      <img src="assets/fragbase-capsule.jpg" alt="FragBase — The Counter-Strike 2 Overlay" class="w-52 rounded border border-steam-edge/60 mb-4" loading="lazy">
+      <div class="flex flex-wrap items-center gap-2 mb-3">
+        <span class="text-xs font-bold px-2.5 py-1 rounded bg-fb-orange/20 text-fb-orange border border-fb-orange/40">OWN PRODUCT</span>
+        <span class="text-xs font-semibold px-2.5 py-1 rounded bg-steam-blue/10 text-steam-blue border border-steam-blue/30">In production · Steam review pending</span>
+      </div>
+      <h3 class="text-white font-bold text-xl">FragBase — CS2 Stats Overlay &amp; Companion</h3>
+      <p class="text-steam-dim text-sm mt-0.5 mb-4">AI Product Manager / Solo Builder (Vibe Coding) · Steam ecosystem</p>
+      <ul class="space-y-2.5 text-[15px]">
+        <li><b class="text-white">Product:</b> live in-match stats via Valve GSI, match history with HLTV Rating 2.0 parsed from local demos, POV clips, PWA companion, Discord Rich Presence.</li>
+        <li><b class="text-white">AI-agent pipeline:</b> task specs → review cycles (5 critical bugs caught pre-release) → asset autogeneration → release gates: 73 autotests, syntax check, e2e smoke.</li>
+        <li><b class="text-white">Steam release:</b> 9-language store page, Steamworks depots/Cloud, auto-updates.</li>
+        <li class="text-steam-blue"><b>Result:</b> in production; when Valve changed the demo format overnight, the parser was migrated and shipped in under 24h.</li>
+      </ul>
+    </div>
+    <div class="p-6 md:p-8 lg:col-span-5 lg:border-l border-t lg:border-t-0 border-steam-edge bg-steam-bg/40">
+      <div class="rounded overflow-hidden border border-steam-edge">
+        <video controls preload="none" poster="assets/shot-overlay.jpg" class="w-full aspect-video" playsinline>
+          <source src="assets/fragbase-trailer-en.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      <p class="text-xs text-steam-dim mt-2 text-center">FragBase trailer — the overlay in action</p>
+      <div class="mt-4 grid grid-cols-3 gap-2">
+        <img src="assets/shot-dashboard.jpg" alt="FragBase dashboard" class="rounded border border-steam-edge/60 w-full aspect-video object-cover" loading="lazy">
+        <img src="assets/shot-history.jpg" alt="FragBase match history" class="rounded border border-steam-edge/60 w-full aspect-video object-cover" loading="lazy">
+        <img src="assets/shot-overlay.jpg" alt="FragBase overlay settings" class="rounded border border-steam-edge/60 w-full aspect-video object-cover" loading="lazy">
+      </div>
+    </div>
+  </article>
+
+  <!-- Monitoring Platform + Career Path -->
+  <div class="grid lg:grid-cols-5 gap-6 mt-6">
+
+    <!-- Monitoring Platform -->
+    <article class="lg:col-span-3 rounded-lg border border-steam-edge bg-steam-panel p-6 md:p-8 flex flex-col">
+      <div class="flex flex-wrap items-center gap-2 mb-3">
+        <span class="text-xs font-bold px-2.5 py-1 rounded bg-steam-blue/20 text-steam-blue border border-steam-blue/40">INTERNAL PRODUCT</span>
+        <span class="text-xs font-semibold px-2.5 py-1 rounded bg-steam-edge/50 text-steam-text border border-steam-edge">In production</span>
+      </div>
+      <h3 class="text-white font-bold text-xl">Automated Monitoring &amp; Analytics Platform</h3>
+      <p class="text-steam-dim text-sm mt-0.5 mb-4">Product Owner / Team Lead · NDA (iGaming/Tech)</p>
+      <ul class="space-y-2.5 text-[15px] flex-1">
+        <li><b class="text-white">Challenge:</b> revenue losses from slow incident detection (60+ min) and alert noise under 5× traffic growth.</li>
+        <li><b class="text-white">Built from scratch:</b> real-time monitoring &amp; analytics — ClickHouse SQL, OpenSearch, Grafana, custom Chrome extension.</li>
+        <li><b class="text-white">Alert quality:</b> incident grouping + automatic comparison against a tunable baseline → −45% junk alerts.</li>
+        <li><b class="text-white">Automation:</b> Jira/Slack integrations, AI tools embedded into team workflows, incl. an own intake bot.</li>
+        <li class="text-steam-blue"><b>Result:</b> detection cut 5–6× — from 60+ min to ~10 min; prevents €400K+ in monthly losses; FTD and retention held at 5× traffic growth.</li>
+      </ul>
+      <div class="mt-6 grid grid-cols-3 gap-3 text-center">
+        <div class="rounded border border-steam-edge bg-steam-bg/60 p-4">
+          <div class="stat text-white font-extrabold text-2xl">5–6×</div>
+          <div class="text-xs text-steam-dim mt-1">faster incident detection</div>
+        </div>
+        <div class="rounded border border-steam-edge bg-steam-bg/60 p-4">
+          <div class="stat text-white font-extrabold text-2xl">−45%</div>
+          <div class="text-xs text-steam-dim mt-1">junk alerts</div>
+        </div>
+        <div class="rounded border border-steam-edge bg-steam-bg/60 p-4">
+          <div class="stat text-white font-extrabold text-2xl">€400K+</div>
+          <div class="text-xs text-steam-dim mt-1">monthly losses prevented</div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Career Path -->
+    <aside id="career" class="lg:col-span-2 rounded-lg border border-steam-edge bg-steam-panel p-6 md:p-8">
+      <h3 class="text-white font-bold text-xl mb-6">Career Path</h3>
+      <ol class="relative border-l-2 border-steam-edge ml-3 space-y-5">
+        <li class="pl-7 relative">
+          <span class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-steam-edge border-2 border-steam-panel"></span>
+          <div class="text-steam-blue font-bold text-sm">2019 – 2020</div>
+          <div class="text-white font-semibold text-[15px]">Customer Support · Marathonbet</div>
+        </li>
+        <li class="pl-7 relative">
+          <span class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-steam-edge border-2 border-steam-panel"></span>
+          <div class="text-steam-blue font-bold text-sm">2020 – 2023</div>
+          <div class="text-white font-semibold text-[15px]">Knowledge Management · Marathonbet</div>
+        </li>
+        <li class="pl-7 relative">
+          <span class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-steam-edge border-2 border-steam-panel"></span>
+          <div class="text-steam-blue font-bold text-sm">2023 – 2024</div>
+          <div class="text-white font-semibold text-[15px]">Payment Technical Manager · iGaming</div>
+        </li>
+        <li class="pl-7 relative">
+          <span class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-steam-edge border-2 border-steam-panel"></span>
+          <div class="text-steam-blue font-bold text-sm">2024 – present</div>
+          <div class="text-white font-semibold text-[15px]">PSP Monitoring Team Leader · iGaming</div>
+        </li>
+        <li class="pl-7 relative">
+          <span class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-fb-orange border-2 border-steam-panel"></span>
+          <div class="text-fb-orange font-bold text-sm">Oct 2026</div>
+          <div class="text-white font-semibold text-[15px]">FragBase — own product, in production</div>
+        </li>
+        <li class="pl-7 relative">
+          <span class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-fb-orange border-2 border-steam-panel"></span>
+          <div class="text-fb-orange font-bold text-sm">Nov 2026</div>
+          <div class="text-white font-semibold text-[15px]">In-house Monitoring Platform — in production</div>
+        </li>
+      </ol>
+      <div class="mt-6 pt-5 border-t border-steam-edge/60">
+        <div class="text-steam-blue font-bold text-xs tracking-widest mb-1">EDUCATION</div>
+        <div class="text-white font-semibold text-[15px]">Law Degree</div>
+        <div class="text-steam-dim text-sm">Belarusian State University</div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ======= AI Pipeline ======= -->
+<section id="pipeline" class="border-y border-steam-edge/60 bg-steam-deep">
+  <div class="max-w-6xl mx-auto px-6 py-16">
+    <h2 class="text-white font-bold text-2xl md:text-3xl mb-2">How I ship with AI agents</h2>
+    <p class="text-steam-dim mb-10">The working loop behind both products — same as managing a dev team, but the team is agents</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="rounded-lg border border-steam-edge bg-steam-panel p-5">
+        <div class="text-fb-orange font-mono font-bold text-sm">01</div>
+        <h3 class="text-white font-bold mt-2">Spec</h3>
+        <p class="text-sm mt-2 text-steam-text/90">Write task specs and context: what to build, constraints, definition of done.</p>
+      </div>
+      <div class="rounded-lg border border-steam-edge bg-steam-panel p-5">
+        <div class="text-fb-orange font-mono font-bold text-sm">02</div>
+        <h3 class="text-white font-bold mt-2">Build</h3>
+        <p class="text-sm mt-2 text-steam-text/90">Agents implement — Claude Code / ZCode, MCP tooling, automated asset pipelines.</p>
+      </div>
+      <div class="rounded-lg border border-steam-edge bg-steam-panel p-5">
+        <div class="text-fb-orange font-mono font-bold text-sm">03</div>
+        <h3 class="text-white font-bold mt-2">Review</h3>
+        <p class="text-sm mt-2 text-steam-text/90">Review cycles with agents; hard release gates: 73 autotests, syntax check, e2e smoke. 5 critical bugs caught pre-release.</p>
+      </div>
+      <div class="rounded-lg border border-steam-edge bg-steam-panel p-5">
+        <div class="text-fb-orange font-mono font-bold text-sm">04</div>
+        <h3 class="text-white font-bold mt-2">Ship</h3>
+        <p class="text-sm mt-2 text-steam-text/90">Release engineering: Steamworks depots, 9-language store page, auto-updates. Incidents fixed in &lt;24h.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= Skills ======= -->
+<section id="skills" class="border-y border-steam-edge/60 bg-steam-deep">
+  <div class="max-w-6xl mx-auto px-6 py-16">
+    <h2 class="text-white font-bold text-2xl md:text-3xl mb-10">Skills</h2>
+    <div class="space-y-6">
+      <div>
+        <h3 class="text-steam-blue font-bold text-sm tracking-widest mb-3">DEVELOPMENT &amp; AI AGENTS</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="chip">AI-Agent Workflows</span><span class="chip">Claude Code</span><span class="chip">MCP</span><span class="chip">Chrome Extensions</span><span class="chip">Steamworks</span><span class="chip">JavaScript / Node.js</span><span class="chip">SQL (ClickHouse)</span><span class="chip">Electron</span><span class="chip">Valve GSI</span><span class="chip">Playwright</span>
+        </div>
+      </div>
+      <div>
+        <h3 class="text-steam-blue font-bold text-sm tracking-widest mb-3">PAYMENT &amp; MONITORING</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="chip">Cascading</span><span class="chip">Grafana</span><span class="chip">Tableau</span><span class="chip">OpenSearch</span><span class="chip">Anti-fraud</span>
+        </div>
+      </div>
+      <div>
+        <h3 class="text-steam-blue font-bold text-sm tracking-widest mb-3">LANGUAGES</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="chip">English (B1+)</span><span class="chip">Russian (Native)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= Contact / Footer ======= -->
+<footer class="max-w-6xl mx-auto px-6 py-16">
+  <h2 class="text-white font-bold text-2xl md:text-3xl mb-4">Contact</h2>
+  <p class="text-steam-dim mb-8">Open to AI Product / Project Manager roles and product-building collaborations.</p>
+  <div class="flex flex-wrap gap-4">
+    <a href="mailto:ccb.terentiev@gmail.com" class="px-6 py-3 rounded bg-steam-edge/60 text-white font-semibold hover:bg-steam-edge transition">ccb.terentiev@gmail.com</a>
+    <a href="https://t.me/terentiev_v" class="px-6 py-3 rounded bg-steam-edge/60 text-white font-semibold hover:bg-steam-edge transition">Telegram @terentiev_v</a>
+    <a href="cv.pdf" download class="px-6 py-3 rounded bg-fb-orange text-[#1a1c26] font-bold hover:brightness-110 transition">⬇ Download CV (PDF)</a>
+  </div>
+  <p class="mt-14 text-xs text-steam-dim/80 text-center">
+    Built with an AI-agent pipeline · HTML + Tailwind · hosted on GitHub Pages · Vladimir Terentiev, 2026
+  </p>
+</footer>
+
+</body>
+</html>
